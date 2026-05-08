@@ -18,7 +18,7 @@ git+https://github.com/yizhongw/transformers.git@left_padding
 seaborn 
 
 flash-attn --no-binary :all:
-vllm==0.2.1.post1
+vllm==0.20.0
 rouge_score
 tensorboard
 wandb
